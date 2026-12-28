@@ -1,0 +1,10 @@
+[Unit]
+Description=Local GPU experiment scheduler
+
+[Service]
+ExecStart=%h/.local/bin/schedule _worker
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

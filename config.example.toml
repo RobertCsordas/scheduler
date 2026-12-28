@@ -1,0 +1,2 @@
+# GPU indices from nvidia-smi, in preference order. Use "all" for every GPU.
+gpus = [1, 2, 3, 4]
